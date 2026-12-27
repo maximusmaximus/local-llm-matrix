@@ -1,0 +1,51 @@
+{
+  "last_updated": "2026-12-27",
+  "description": "Flat list of top recommended models for high-end gaming PCs (24-32GB VRAM). Pull this file from other agents.",
+  "models": [
+    {
+      "category": "uncensored_abliterated",
+      "name": "Huihui Qwen3.8 27B Abliterated",
+      "ollama_tag": "huihui_ai/qwen3.8-abliterated",
+      "hf_repo": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "estimated_vram_q4": 16.5,
+      "recommended_for": "24GB+",
+      "notes": "Highly popular abliterated version. Apache 2.0."
+    },
+    {
+      "category": "general",
+      "name": "Qwen3.8 27B",
+      "ollama_tag": "qwen3.8:27b",
+      "hf_repo": "Qwen/Qwen3.8-27B",
+      "estimated_vram_q5": 21.2,
+      "recommended_for": "24GB",
+      "notes": "Strong all-rounder, fits Q5 with 32k context on 24GB."
+    },
+    {
+      "category": "coding",
+      "name": "Qwen3.8 27B",
+      "ollama_tag": "qwen3.8:27b",
+      "hf_repo": "Qwen/Qwen3.8-27B",
+      "estimated_vram_q4": 16.5,
+      "recommended_for": "24GB",
+      "notes": "Excellent SWE-bench performance."
+    },
+    {
+      "category": "uncensored_abliterated",
+      "name": "Gemma 4 31B Heretic",
+      "ollama_tag": "hf.co/mradermacher/gemma-4-31B-it-heretic-GGUF:Q4_K_M",
+      "hf_repo": "coder3101/gemma-4-31B-it-heretic",
+      "estimated_vram_q4": 18.7,
+      "recommended_for": "24GB",
+      "notes": "Published refusal and quality scores."
+    },
+    {
+      "category": "general",
+      "name": "Qwen3.6 35B-A3B",
+      "ollama_tag": "qwen3.6:35b-a3b",
+      "hf_repo": "Qwen/Qwen3.6-35B-A3B",
+      "estimated_vram_q5": 27.1,
+      "recommended_for": "32GB",
+      "notes": "MoE, long context friendly on 32GB."
+    }
+  ]
+}

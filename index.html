@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local LLM Matrix - Home Gaming PCs</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; background: #111; color: #eee; }
+    h1, h2 { color: #4af; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #333; padding: 0.5rem; text-align: left; }
+    th { background: #222; }
+    details { margin: 0.5rem 0; }
+    summary { cursor: pointer; color: #4af; }
+    .info { color: #aaa; font-size: 0.9em; }
+    .updated { background: #222; padding: 0.5rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Local LLM Matrix for High-End Home Gaming PCs</h1>
+  <div class="updated">Last Updated: 2026-12-27 | Data for agents: <a href="data/latest_models.json" style="color:#4af;">latest_models.json</a></div>
+
+  <h2>Best Practices</h2>
+  <details>
+    <summary><i>i</i> Key recommendations for running LLMs on RTX 4090/5090 class hardware</summary>
+    <p>VRAM is the primary constraint. Prefer GGUF Q4_K_M or Q5_K_M quantization. Use Ollama or LM Studio. Full GPU offload preferred; for larger MoE use system RAM offload with 64GB+ RAM. Close other GPU apps. See sources below.</p>
+  </details>
+
+  <h2>Top Models by Category (24-32GB focus)</h2>
+  <p>Short descriptions shown. Click the <i>i</i> for full details, sources, and notes.</p>
+
+  <h3>Uncensored / Abliterated (Obliterated)</h3>
+  <table>
+    <tr><th>Rank</th><th>Model</th><th>Est. VRAM (Q4)</th><th>Info</th></tr>
+    <tr><td>1</td><td>Huihui Qwen3.8 27B Abliterated</td><td>~16.5 GB</td><td><details><summary>i</summary>Popular abliterated (refusal removed) version of Qwen3.8 27B. High downloads. Apache 2.0. Ollama available. Sources: HF, reviewai.net, commentllm.com (Dec 2026).</details></td></tr>
+    <tr><td>2</td><td>Gemma 4 31B Heretic</td><td>~18.7 GB</td><td><details><summary>i</summary>Heretic abliteration with published willingness and knowledge scores. Good quality retention. Sources: commentllm.com, HF model cards.</details></td></tr>
+  </table>
+
+  <h3>General / Chat</h3>
+  <table>
+    <tr><th>Rank</th><th>Model</th><th>Est. VRAM</th><th>Info</th></tr>
+    <tr><td>1</td><td>Qwen3.8 27B</td><td>Q5 ~21 GB (32k ctx)</td><td><details><summary>i</summary>Strong all-rounder for 24GB cards. Apache 2.0. Sources: Aliteq VRAM tiers (Dec 2026), HF.</details></td></tr>
+  </table>
+
+  <p class="info">Full matrix, more categories, and sources coming. Data is structured in /data/ for easy updates. Star the repo and check back for updates.</p>
+
+  <h2>Sources</h2>
+  <ul>
+    <li><a href="https://aliteq.com/best-local-llm-vram-tiers-what-actually-fits" style="color:#4af;">Aliteq Best Local LLM by VRAM</a> (Dec 2026)</li>
+    <li>Hugging Face model cards and download rankings</li>
+    <li>commentllm.com, reviewai.net, abliterator.ai for uncensored/abliterated</li>
+    <li>Ollama library</li>
+  </ul>
+</body>
+</html>
