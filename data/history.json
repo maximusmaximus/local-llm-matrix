@@ -1,7 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "total_runs": 1,
+  "total_runs": 2,
   "runs": [
+    {
+      "timestamp": "2026-12-27T22:10:29Z",
+      "date": "2026-12-27",
+      "content_hash": "15439e1e91bab74c0beaa52ddc43672f80aa6cf7d397b32bc1669670751a9328",
+      "trigger": "workflow_dispatch",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "Reasoning: added UD 2.0 Qwen3.6 35B A3B Claude 4.6 Opus Reasoning Distilled.",
+        "Reasoning: removed LFM2.5 1.2B Thinking."
+      ]
+    },
     {
       "timestamp": "2026-12-27T22:06:28Z",
       "date": "2026-12-27",
