@@ -13,7 +13,7 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 ## Live Matrix Snapshot
 
 <!-- MATRIX:START -->
-> **Live Snapshot:** `2026-12-27` · `70` ranked entries across `7` categories · `56` fit RTX 4090 (24 GB) · `58` fit RTX 5090 (32 GB) · Sources healthy: `6/6` · Hash: `164ac9fd643a`
+> **Live Snapshot:** `2026-12-27` · `70` ranked entries across `7` categories · `55` fit RTX 4090 (24 GB) · `58` fit RTX 5090 (32 GB) · Sources healthy: `6/6` · Hash: `15439e1e91ba`
 
 ### General / Chat
 

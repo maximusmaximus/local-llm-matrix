@@ -1,8 +1,8 @@
 # Local LLM Matrix for High-End Home Gaming PCs
 
 Last Updated: 2026-12-27
-Generated At: 2026-12-27T22:06:28Z
-Content Hash: 164ac9fd643ade3e44287a6ae4d30ba574b2e7c79e6597612e8a2b277654d0d6
+Generated At: 2026-12-27T22:10:29Z
+Content Hash: 15439e1e91bab74c0beaa52ddc43672f80aa6cf7d397b32bc1669670751a9328
 Categories: 7 | Ranked Models: 70 | Healthy Sources: 6/6
 
 ## Machine-Readable Endpoints
@@ -55,9 +55,9 @@ Categories: 7 | Ranked Models: 70 | Healthy Sources: 6/6
 5. DeepSeek R1 Distill Qwen 14B | vram_q4=10.6GB | tier=<=12GB | ollama=deepseek-r1:14b | hf=unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF | downloads=217477
 6. DeepSeek R1 Distill Qwen 32B | vram_q4=21.6GB | tier=24GB | ollama=deepseek-r1:32b | hf=bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF | downloads=85818
 7. DeepSeek R1 Distill Qwen 7B | vram_q4=6.3GB | tier=<=12GB | ollama=deepseek-r1:7b | hf=bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF | downloads=152585
-8. Mellum2.1 12B A2.5B Thinking | vram_q4=9.7GB | tier=<=12GB | ollama=hf.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF:Q4_K_M | hf=JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF | downloads=78442
-9. Qwen3.5 4B Claude 4.6 Opus Reasoning Distilled | vram_q4=4.3GB | tier=<=12GB | ollama=hf.co/Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-GGUF:Q4_K_M | hf=Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-GGUF | downloads=142409
-10. LFM2.5 1.2B Thinking | vram_q4=2.3GB | tier=<=12GB | ollama=hf.co/LiquidAI/LFM2.5-1.2B-Thinking-GGUF:Q4_K_M | hf=LiquidAI/LFM2.5-1.2B-Thinking-GGUF | downloads=270365
+8. UD 2.0 Qwen3.6 35B A3B Claude 4.6 Opus Reasoning Distilled | vram_q4=24.6GB | tier=32GB | ollama=hf.co/mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF:Q4_K_M | hf=mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF | downloads=659691
+9. Mellum2.1 12B A2.5B Thinking | vram_q4=9.7GB | tier=<=12GB | ollama=hf.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF:Q4_K_M | hf=JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF | downloads=78442
+10. Qwen3.5 4B Claude 4.6 Opus Reasoning Distilled | vram_q4=4.3GB | tier=<=12GB | ollama=hf.co/Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-GGUF:Q4_K_M | hf=Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled-GGUF | downloads=142409
 
 ## Multimodal / Vision (multimodal)
 1. Qwen4 35B A3B | vram_q4=37.7GB | tier=48GB+ MoE Offload | ollama=qwen4:35b-a3b | hf=unsloth/Qwen4-35B-A3B-GGUF | downloads=46486217
