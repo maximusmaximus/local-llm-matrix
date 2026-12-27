@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "total_runs": 1,
+  "runs": [
+    {
+      "timestamp": "2026-12-27T22:06:28Z",
+      "date": "2026-12-27",
+      "content_hash": "164ac9fd643ade3e44287a6ae4d30ba574b2e7c79e6597612e8a2b277654d0d6",
+      "trigger": "initial-build",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "No ranking or VRAM tier changes detected since previous snapshot."
+      ]
+    }
+  ]
+}

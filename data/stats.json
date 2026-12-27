@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-27",
+  "generated_at": "2026-12-27T22:06:28Z",
+  "content_hash": "164ac9fd643ade3e44287a6ae4d30ba574b2e7c79e6597612e8a2b277654d0d6",
+  "metrics": {
+    "categories_count": 7,
+    "models_total": 70,
+    "unique_hf_repos": 59,
+    "ollama_verified_count": 19,
+    "fits_24gb_count": 56,
+    "fits_32gb_count": 58,
+    "sources_healthy": 6,
+    "sources_total": 6,
+    "sources_health_pct": 100.0,
+    "avg_source_latency_ms": 323
+  },
+  "last_update": {
+    "trigger": "initial-build",
+    "meaningful_change": true,
+    "changes": [
+      "No ranking or VRAM tier changes detected since previous snapshot."
+    ]
+  }
+}

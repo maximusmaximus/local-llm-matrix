@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maximusmaximus.github.io/local-llm-matrix/schema/latest_models.schema.json",
+  "title": "Local LLM Matrix — latest_models.json (Agent Feed)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "last_updated",
+    "generated_at",
+    "content_hash",
+    "description",
+    "models"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "minLength": 1 },
+    "last_updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "generated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "content_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "description": { "type": "string", "minLength": 10 },
+    "categories": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "models": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "rank",
+          "name",
+          "ollama_tag",
+          "hf_repo",
+          "recommended_for",
+          "vram_tier",
+          "notes",
+          "hf_url"
+        ],
+        "properties": {
+          "category": { "type": "string", "minLength": 1 },
+          "rank": { "type": "integer", "minimum": 1, "maximum": 10 },
+          "name": { "type": "string", "minLength": 1 },
+          "ollama_tag": { "type": "string", "minLength": 1 },
+          "ollama_url": { "type": ["string", "null"] },
+          "ollama_verified": { "type": "boolean" },
+          "hf_repo": { "type": "string", "pattern": "^[^/\\s]+/[^/\\s]+$" },
+          "gguf_repo": { "type": ["string", "null"] },
+          "hf_url": { "type": "string", "pattern": "^https://" },
+          "estimated_vram_q4": { "type": ["number", "null"], "minimum": 0 },
+          "estimated_vram_q5": { "type": ["number", "null"], "minimum": 0 },
+          "quant_sizes_gib": { "type": "object" },
+          "recommended_for": { "type": "string", "minLength": 1 },
+          "vram_tier": { "type": "string", "enum": ["12gb", "16gb", "24gb", "32gb", "48gb_plus"] },
+          "downloads": { "type": ["integer", "null"], "minimum": 0 },
+          "likes": { "type": ["integer", "null"], "minimum": 0 },
+          "trending_score": { "type": ["number", "null"], "minimum": 0 },
+          "context_length": { "type": ["integer", "null"], "minimum": 0 },
+          "architecture": { "type": ["string", "null"] },
+          "is_moe": { "type": "boolean" },
+          "license": { "type": ["string", "null"] },
+          "curated": { "type": "boolean" },
+          "score": { "type": ["number", "null"], "minimum": 0 },
+          "last_modified": { "type": ["string", "null"] },
+          "source": { "type": "string" },
+          "notes": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

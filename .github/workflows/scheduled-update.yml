@@ -1,0 +1,332 @@
+name: Scheduled Matrix Update
+
+on:
+  schedule:
+    # Twice-daily off-peak UTC sync (04:23 & 16:23 UTC) to pull latest HF GGUF launches.
+    # Monday morning runs --force so stats stay fresh & GitHub never auto-disables cron.
+    - cron: "23 4,16 * * *"
+  workflow_dispatch:
+    inputs:
+      auto_merge:
+        description: "Automatically squash-merge the PR after CI, smoke & E2E tests pass"
+        required: false
+        default: true
+        type: boolean
+      force_update:
+        description: "Force refresh feeds, README, llms.txt & Pages even if rankings are unchanged"
+        required: false
+        default: true
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  group: scheduled-matrix-update
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Pull latest upstream data & open PR
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    outputs:
+      changed: ${{ steps.open_pr.outputs.changed }}
+      branch: ${{ steps.open_pr.outputs.branch }}
+      pr_number: ${{ steps.open_pr.outputs.pr_number }}
+      pages_drifted: ${{ steps.pages_drift.outputs.drifted }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.MATRIX_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Check live GitHub Pages drift (self-healing guard)
+        id: pages_drift
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, time, urllib.request
+
+          local_stats = json.load(open("data/stats.json", encoding="utf-8"))
+          local_at = local_stats.get("generated_at", "")
+          local_hash = local_stats.get("content_hash", "")
+          url = f"https://maximusmaximus.github.io/local-llm-matrix/data/stats.json?cb={int(time.time())}"
+
+          drifted = "false"
+          try:
+              req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", "User-Agent": "local-llm-matrix-cd/1.0"})
+              with urllib.request.urlopen(req, timeout=10) as r:
+                  live_stats = json.loads(r.read().decode("utf-8"))
+              if live_stats.get("generated_at") != local_at or live_stats.get("content_hash") != local_hash:
+                  drifted = "true"
+          except Exception:
+              drifted = "true"
+          print(f"drifted={drifted}")
+          PY
+      - name: Fetch latest Hugging Face & Ollama data
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          FORCE_INPUT: ${{ inputs.force_update }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            TRIGGER="workflow_dispatch"
+            if [ "$FORCE_INPUT" = "false" ]; then
+              EXTRA_FLAGS="--if-changed"
+            else
+              EXTRA_FLAGS="--force"
+            fi
+          else
+            TRIGGER="ci-schedule"
+            DAY_OF_WEEK=$(date -u +%u)
+            HOUR_UTC=$(date -u +%-H)
+            if [ "$DAY_OF_WEEK" = "1" ] && [ "$HOUR_UTC" -lt 12 ]; then
+              EXTRA_FLAGS="--force"
+            else
+              EXTRA_FLAGS="--if-changed"
+            fi
+          fi
+          python scripts/update_matrix.py \
+            --root . \
+            --allow-live-fetch \
+            --trigger "$TRIGGER" \
+            $EXTRA_FLAGS
+      - name: Verify security hygiene, schemas, parity & unit tests
+        run: |
+          python scripts/security_scan.py --root .
+          python scripts/update_matrix.py --root . --check
+          pytest -v -m unit
+      - name: Open Pull Request for validated update
+        id: open_pr
+        env:
+          GH_TOKEN: ${{ secrets.MATRIX_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          if [ -z "$(git status --porcelain -- data/ README.md llms.txt index.html)" ]; then
+            echo "No matrix changes to publish."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          DATE_STR=$(python -c "import json; print(json.load(open('data/matrix.json'))['last_updated'])")
+          BRANCH="chore/matrix-update-${DATE_STR}-r${RUN_NUMBER}"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/ README.md llms.txt index.html
+          git commit -m "chore: update local LLM matrix & GitHub Pages (${DATE_STR})"
+          git push -u origin "$BRANCH" --force
+
+          python - <<'PY' > /tmp/pr_body.md
+          import json
+          matrix = json.load(open("data/matrix.json", encoding="utf-8"))
+          stats = json.load(open("data/stats.json", encoding="utf-8"))
+          m = stats["metrics"]
+          changes = stats["last_update"]["changes"]
+          lines = [
+              f"## Automated Local LLM Matrix Update (`{matrix['last_updated']}`)",
+              "",
+              f"- **Generated At (UTC):** `{matrix['generated_at']}`",
+              f"- **Content Hash:** `{matrix['content_hash'][:12]}`",
+              f"- **Ranked Entries:** `{m['models_total']}` across `{m['categories_count']}` categories (`{m['unique_hf_repos']}` unique HF repos)",
+              f"- **GPU Fit:** `{m['fits_24gb_count']}` fit RTX 4090 (24 GB) · `{m['fits_32gb_count']}` fit RTX 5090 (32 GB)",
+              f"- **Ollama Verified:** `{m['ollama_verified_count']}`",
+              f"- **Source Health:** `{m['sources_healthy']}/{m['sources_total']}` ({m['sources_health_pct']:.0f}%, avg `{m['avg_source_latency_ms']} ms`)",
+              "",
+              "### Changes in This Run",
+              "",
+          ]
+          for item in changes:
+              lines.append(f"- {item}")
+          lines.extend([
+              "",
+              "### Automated Verification Gate",
+              "- Zero-leak security scan (`scripts/security_scan.py`): passed",
+              "- Draft 2020-12 JSON Schema & doc parity (`--check`): passed",
+              "- Unit, HTTP smoke & Playwright E2E suite: runs via reusable `ci.yml` before auto-merge",
+          ])
+          print("\n".join(lines))
+          PY
+
+          gh pr create \
+            --title "chore: update local LLM matrix & GitHub Pages (${DATE_STR})" \
+            --body-file /tmp/pr_body.md \
+            --base main \
+            --head "$BRANCH"
+
+          PR_NUMBER=$(gh pr view "$BRANCH" --json number -q .number)
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "branch=${BRANCH}" >> "$GITHUB_OUTPUT"
+          echo "pr_number=${PR_NUMBER}" >> "$GITHUB_OUTPUT"
+
+  verify:
+    name: Full CI, Smoke & Playwright E2E Gate
+    needs: generate
+    if: needs.generate.outputs.changed == 'true'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/ci.yml
+    with:
+      ref: ${{ needs.generate.outputs.branch }}
+
+  merge:
+    name: Squash-merge verified PR
+    needs: [generate, verify]
+    if: needs.generate.outputs.changed == 'true' && (github.event_name == 'schedule' || inputs.auto_merge != false)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    outputs:
+      merged: ${{ steps.do_merge.outputs.merged }}
+    steps:
+      - name: Squash-merge verified PR into main
+        id: do_merge
+        env:
+          GH_TOKEN: ${{ secrets.MATRIX_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ needs.generate.outputs.pr_number }}
+          BRANCH: ${{ needs.generate.outputs.branch }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh pr merge "$PR_NUMBER" -R "$REPO" --squash
+          gh api -X DELETE "repos/${REPO}/git/refs/heads/${BRANCH}" || true
+          echo "merged=true" >> "$GITHUB_OUTPUT"
+
+  build_pages:
+    name: Build merged GitHub Pages artifact
+    needs: [generate, merge]
+    if: >-
+      ${{
+        !cancelled() &&
+        needs.generate.result == 'success' &&
+        (
+          (needs.merge.result == 'success' && needs.merge.outputs.merged == 'true') ||
+          (needs.generate.outputs.changed != 'true' && needs.generate.outputs.pages_drifted == 'true')
+        )
+      }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      expected_generated_at: ${{ steps.meta.outputs.generated_at }}
+      expected_hash: ${{ steps.meta.outputs.content_hash }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify merged main parity & hygiene
+        run: |
+          python scripts/security_scan.py --root .
+          python scripts/update_matrix.py --root . --check
+      - name: Build minimal _site artifact
+        run: python scripts/build_site.py --root . --out _site
+      - name: Read merged live metadata
+        id: meta
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          stats = json.load(open("data/stats.json", encoding="utf-8"))
+          print(f"generated_at={stats.get('generated_at', '')}")
+          print(f"content_hash={stats.get('content_hash', '')}")
+          PY
+      - name: Upload merged GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+          retention-days: 1
+
+  deploy_pages:
+    name: Deploy & smoke-test live GitHub Pages
+    needs: [build_pages]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy_1.outputs.page_url || steps.deploy_2.outputs.page_url || steps.deploy_3.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Wait for github-pages artifact visibility
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            COUNT=$(gh api "repos/${REPO}/actions/runs/${RUN_ID}/artifacts" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length' 2>/dev/null || echo "0")
+            if [ "${COUNT:-0}" -ge 1 ]; then
+              echo "github-pages artifact visible on attempt ${attempt}."
+              exit 0
+            fi
+            echo "Waiting for github-pages artifact metadata (attempt ${attempt}/6)..."
+            sleep 5
+          done
+          echo "Proceeding to deploy-pages after artifact visibility poll."
+
+      - name: Deploy latest GitHub Pages (attempt 1)
+        id: deploy_1
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Backoff before retry 2
+        if: steps.deploy_1.outcome != 'success'
+        run: sleep 20
+
+      - name: Deploy latest GitHub Pages (attempt 2)
+        id: deploy_2
+        if: steps.deploy_1.outcome != 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Backoff before retry 3
+        if: steps.deploy_1.outcome != 'success' && steps.deploy_2.outcome != 'success'
+        run: sleep 40
+
+      - name: Deploy latest GitHub Pages (attempt 3)
+        id: deploy_3
+        if: steps.deploy_1.outcome != 'success' && steps.deploy_2.outcome != 'success'
+        uses: actions/deploy-pages@v5
+
+      - name: Verify live GitHub Pages endpoints & version
+        env:
+          EXPECTED_AT: ${{ needs.build_pages.outputs.expected_generated_at }}
+          EXPECTED_HASH: ${{ needs.build_pages.outputs.expected_hash }}
+          PAGES_URL: https://maximusmaximus.github.io/local-llm-matrix
+        run: |
+          python scripts/smoke_live_pages.py \
+            --base-url "$PAGES_URL" \
+            --expected-generated-at "$EXPECTED_AT" \
+            --expected-hash "$EXPECTED_HASH" \
+            --attempts 12 \
+            --interval-sec 10 \
+            --warn-only-on-propagation

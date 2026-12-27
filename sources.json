@@ -1,0 +1,559 @@
+{
+  "schema_version": "1.0.0",
+  "repo": "maximusmaximus/local-llm-matrix",
+  "pages_url": "https://maximusmaximus.github.io/local-llm-matrix/",
+  "limits": {
+    "top_n_per_category": 10,
+    "min_categories_required": 6,
+    "min_total_models_required": 25,
+    "max_history_runs": 60,
+    "blob_enrich_candidates_per_category": 16,
+    "hf_query_limit": 35
+  },
+  "vram_overhead": {
+    "runtime_and_kv_gb_base": 1.6,
+    "kv_gb_per_10b_params": 0.45,
+    "mmproj_default_gb": 0.9,
+    "q4_gb_per_billion_params": 0.60,
+    "q5_gb_per_billion_params": 0.72,
+    "q8_gb_per_billion_params": 1.08
+  },
+  "vram_tiers": [
+    {
+      "id": "12gb",
+      "label": "<=12 GB",
+      "hardware": "RTX 3060 / 4070 / Dual-use Gaming",
+      "max_gb": 12.0
+    },
+    {
+      "id": "16gb",
+      "label": "16 GB",
+      "hardware": "RTX 4080 / 5070 Ti / 5080",
+      "max_gb": 16.0
+    },
+    {
+      "id": "24gb",
+      "label": "24 GB",
+      "hardware": "RTX 3090 / RTX 4090",
+      "max_gb": 24.0
+    },
+    {
+      "id": "32gb",
+      "label": "32 GB",
+      "hardware": "RTX 5090",
+      "max_gb": 32.0
+    },
+    {
+      "id": "48gb_plus",
+      "label": "48 GB+ / Offload",
+      "hardware": "Multi-GPU / MoE + 64GB+ RAM",
+      "max_gb": null
+    }
+  ],
+  "trusted_quantizers": [
+    "unsloth",
+    "ggml-org",
+    "Qwen",
+    "google",
+    "nvidia",
+    "mistralai",
+    "deepseek-ai",
+    "zai-org",
+    "meta-llama",
+    "bartowski",
+    "huihui-ai",
+    "ISTA-DASLab",
+    "mradermacher",
+    "AtomicChat",
+    "SC117"
+  ],
+  "excluded_pipelines": [
+    "text-to-speech",
+    "automatic-speech-recognition",
+    "audio-to-audio",
+    "audio-classification",
+    "text-to-audio",
+    "text-to-image",
+    "image-to-image",
+    "text-to-video",
+    "image-to-video",
+    "image-classification",
+    "object-detection",
+    "image-segmentation",
+    "depth-estimation",
+    "feature-extraction",
+    "sentence-similarity",
+    "fill-mask",
+    "token-classification",
+    "zero-shot-classification",
+    "zero-shot-image-classification",
+    "reinforcement-learning",
+    "robotics",
+    "tabular-classification",
+    "tabular-regression"
+  ],
+  "excluded_name_tokens": [
+    "audio.cpp",
+    "ace-step",
+    "whisper",
+    "kokoro",
+    "parakeet",
+    "tts",
+    "asr",
+    "bark",
+    "chatterbox",
+    "orpheus",
+    "embed",
+    "embedding",
+    "rerank",
+    "reranker",
+    "bge-",
+    "e5-",
+    "clip",
+    "siglip",
+    "flux",
+    "sdxl",
+    "wan2",
+    "stable-diffusion",
+    "mmproj-only",
+    "lora",
+    "adapter",
+    "dflash",
+    "draft",
+    "reward",
+    "classifier",
+    "guard",
+    "moderation",
+    "all-devices",
+    "loyal-6gb",
+    "strata"
+  ],
+  "uncensored_tokens": [
+    "abliterat",
+    "obliterat",
+    "uncensored",
+    "heretic",
+    "unfiltered",
+    "refusal",
+    "josiefied",
+    "lorablated",
+    "derestrict"
+  ],
+  "categories": [
+    {
+      "id": "general",
+      "label": "General / Chat",
+      "short_label": "General",
+      "description": "Best all-round open-weight LLMs ranked by Hugging Face GGUF adoption, momentum, and RTX 4090/5090 fit.",
+      "queries": [
+        {
+          "sort": "downloads",
+          "filter": "gguf",
+          "limit": 35
+        },
+        {
+          "sort": "trendingScore",
+          "filter": "gguf",
+          "pipeline_tag": "text-generation",
+          "limit": 25
+        }
+      ],
+      "exclude_uncensored": true,
+      "require_keywords": [],
+      "max_q4_vram_gb": null
+    },
+    {
+      "id": "coding",
+      "label": "Coding / Agents",
+      "short_label": "Coding",
+      "description": "Code generation, SWE-bench, tool calling, and local agentic workflows tuned for fast token throughput.",
+      "queries": [
+        {
+          "search": "coder",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 35
+        },
+        {
+          "search": "coding",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 25
+        },
+        {
+          "search": "devstral",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 15
+        }
+      ],
+      "exclude_uncensored": false,
+      "require_keywords": ["coder", "coding", "code", "devstral", "codestral", "swe"],
+      "max_q4_vram_gb": null
+    },
+    {
+      "id": "uncensored_abliterated",
+      "label": "Uncensored / Abliterated",
+      "short_label": "Uncensored",
+      "description": "Refusal-removed, abliterated, and Heretic-tuned builds balancing low refusal rates with capability retention.",
+      "queries": [
+        {
+          "search": "abliterated",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 35
+        },
+        {
+          "search": "heretic",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 35
+        },
+        {
+          "search": "uncensored",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 25
+        }
+      ],
+      "exclude_uncensored": false,
+      "require_keywords": ["abliterat", "obliterat", "uncensored", "heretic", "josiefied", "lorablated"],
+      "max_q4_vram_gb": null
+    },
+    {
+      "id": "reasoning",
+      "label": "Reasoning",
+      "short_label": "Reasoning",
+      "description": "Chain-of-thought, RL/distilled thinking, and math/science problem solvers running locally.",
+      "queries": [
+        {
+          "search": "reasoning",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 30
+        },
+        {
+          "search": "r1-distill",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 25
+        },
+        {
+          "search": "think",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 20
+        },
+        {
+          "search": "qwq",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 15
+        }
+      ],
+      "exclude_uncensored": false,
+      "require_keywords": ["reasoning", "reasoner", "think", "r1", "qwq", "openthinker", "nemotron"],
+      "max_q4_vram_gb": null
+    },
+    {
+      "id": "multimodal",
+      "label": "Multimodal / Vision",
+      "short_label": "Vision",
+      "description": "Vision-language and multimodal GGUF models that accept images alongside text (including mmproj overhead).",
+      "queries": [
+        {
+          "pipeline_tag": "image-text-to-text",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 35
+        },
+        {
+          "search": "vl",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 25
+        },
+        {
+          "search": "vision",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 20
+        }
+      ],
+      "exclude_uncensored": true,
+      "require_pipeline_or_keywords": {
+        "pipeline_tags": ["image-text-to-text"],
+        "keywords": ["vl", "vision", "multimodal", "vlm", "pixtral", "internvl", "minicpm-v"]
+      },
+      "max_q4_vram_gb": null
+    },
+    {
+      "id": "efficient",
+      "label": "Efficient / Small",
+      "short_label": "Efficient",
+      "description": "Compact models (<=12 GB estimated Q4 VRAM) ideal for fast local agents and dual-use gaming + LLM rigs.",
+      "queries": [
+        {
+          "sort": "downloads",
+          "filter": "gguf",
+          "pipeline_tag": "text-generation",
+          "limit": 35
+        },
+        {
+          "sort": "trendingScore",
+          "filter": "gguf",
+          "pipeline_tag": "text-generation",
+          "limit": 30
+        },
+        {
+          "search": "4B",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 20
+        },
+        {
+          "search": "9B",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 20
+        }
+      ],
+      "exclude_uncensored": true,
+      "require_keywords": [],
+      "max_q4_vram_gb": 12.0
+    },
+    {
+      "id": "roleplay",
+      "label": "Roleplay / Creative",
+      "short_label": "Roleplay",
+      "description": "Creative writing, storytelling, and character roleplay finetunes ranked by live community usage.",
+      "queries": [
+        {
+          "search": "roleplay",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 30
+        },
+        {
+          "search": "RP",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 30
+        },
+        {
+          "search": "creative",
+          "filter": "gguf",
+          "sort": "downloads",
+          "limit": 20
+        }
+      ],
+      "exclude_uncensored": false,
+      "require_keywords": ["roleplay", "rp", "creative", "writing", "story", "fable", "fiction", "nsfw"],
+      "max_q4_vram_gb": null
+    }
+  ],
+  "curated_anchors": [
+    {
+      "category": "uncensored_abliterated",
+      "name": "Huihui Qwen3.8 27B Abliterated",
+      "hf_repo": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "gguf_repo": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "ollama_tag": "huihui_ai/qwen3.8-abliterated",
+      "estimated_vram_q4": 16.5,
+      "recommended_for": "24GB+",
+      "notes": "Popular abliterated build of Qwen3.8 27B. Apache 2.0 with official Ollama tag."
+    },
+    {
+      "category": "general",
+      "name": "Qwen3.8 27B",
+      "hf_repo": "Qwen/Qwen3.8-27B",
+      "gguf_repo": "unsloth/Qwen3.8-27B-GGUF",
+      "ollama_tag": "qwen3.8:27b",
+      "estimated_vram_q5": 21.2,
+      "recommended_for": "24GB",
+      "notes": "Strong all-rounder; fits Q5_K_M with 32k context on RTX 4090 (24 GB). Apache 2.0."
+    },
+    {
+      "category": "coding",
+      "name": "Qwen3.8 27B",
+      "hf_repo": "Qwen/Qwen3.8-27B",
+      "gguf_repo": "unsloth/Qwen3.8-27B-GGUF",
+      "ollama_tag": "qwen3.8:27b",
+      "estimated_vram_q4": 16.5,
+      "recommended_for": "24GB",
+      "notes": "Strong SWE-bench and tool-calling baseline on 24 GB cards."
+    },
+    {
+      "category": "uncensored_abliterated",
+      "name": "Gemma 4 31B Heretic",
+      "hf_repo": "coder3101/gemma-4-31B-it-heretic",
+      "gguf_repo": "mradermacher/gemma-4-31B-it-heretic-GGUF",
+      "ollama_tag": "hf.co/mradermacher/gemma-4-31B-it-heretic-GGUF:Q4_K_M",
+      "estimated_vram_q4": 18.7,
+      "recommended_for": "24GB",
+      "notes": "Heretic abliteration with published refusal and quality-retention scores."
+    },
+    {
+      "category": "general",
+      "name": "Qwen3.6 35B-A3B",
+      "hf_repo": "Qwen/Qwen3.6-35B-A3B",
+      "gguf_repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+      "ollama_tag": "qwen3.6:35b-a3b",
+      "estimated_vram_q5": 27.1,
+      "recommended_for": "32GB",
+      "notes": "Sparse MoE; long-context friendly on RTX 5090 (32 GB)."
+    }
+  ],
+  "ollama_slug_hints": [
+    {
+      "repos": ["unsloth/Qwen4-35B-A3B-GGUF", "Qwen/Qwen4-35B-A3B"],
+      "ollama_tag": "qwen4:35b-a3b",
+      "check_path": "library/qwen4"
+    },
+    {
+      "repos": ["unsloth/Qwen3.8-27B-GGUF", "Qwen/Qwen3.8-27B", "bartowski/Qwen3.8-27B-GGUF"],
+      "ollama_tag": "qwen3.8:27b",
+      "check_path": "library/qwen3.8"
+    },
+    {
+      "repos": ["unsloth/Qwen3.8-Flash-Next-GGUF", "Qwen/Qwen3.8-Flash-Next"],
+      "ollama_tag": "qwen3.8-flash-next",
+      "check_path": "library/qwen3.8-flash-next"
+    },
+    {
+      "repos": ["unsloth/Qwen3.6-35B-A3B-GGUF", "Qwen/Qwen3.6-35B-A3B"],
+      "ollama_tag": "qwen3.6:35b-a3b",
+      "check_path": "library/qwen3.6"
+    },
+    {
+      "repos": ["unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF", "Qwen/Qwen3-Coder-30B-A3B-Instruct"],
+      "ollama_tag": "qwen3-coder:30b",
+      "check_path": "library/qwen3-coder"
+    },
+    {
+      "repos": ["Qwen/Qwen3-VL-8B-Instruct-GGUF", "unsloth/Qwen3-VL-8B-Instruct-GGUF"],
+      "ollama_tag": "qwen3-vl:8b",
+      "check_path": "library/qwen3-vl"
+    },
+    {
+      "repos": ["Qwen/Qwen3-VL-4B-Instruct-GGUF", "unsloth/Qwen3-VL-4B-Instruct-GGUF"],
+      "ollama_tag": "qwen3-vl:4b",
+      "check_path": "library/qwen3-vl"
+    },
+    {
+      "repos": ["Qwen/Qwen3-VL-2B-Instruct-GGUF", "unsloth/Qwen3-VL-2B-Instruct-GGUF"],
+      "ollama_tag": "qwen3-vl:2b",
+      "check_path": "library/qwen3-vl"
+    },
+    {
+      "repos": ["unsloth/Qwen3-4B-GGUF", "Qwen/Qwen3-4B-GGUF"],
+      "ollama_tag": "qwen3:4b",
+      "check_path": "library/qwen3"
+    },
+    {
+      "repos": ["unsloth/Qwen3-8B-GGUF", "Qwen/Qwen3-8B-GGUF"],
+      "ollama_tag": "qwen3:8b",
+      "check_path": "library/qwen3"
+    },
+    {
+      "repos": ["unsloth/gemma-4-26B-A4B-it-GGUF", "google/gemma-4-26B-A4B-it"],
+      "ollama_tag": "gemma4:26b",
+      "check_path": "library/gemma4"
+    },
+    {
+      "repos": ["unsloth/gemma-4-31B-it-GGUF", "google/gemma-4-31B-it"],
+      "ollama_tag": "gemma4:31b",
+      "check_path": "library/gemma4"
+    },
+    {
+      "repos": ["unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF", "bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF"],
+      "ollama_tag": "deepseek-r1:32b",
+      "check_path": "library/deepseek-r1"
+    },
+    {
+      "repos": ["unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF", "bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF"],
+      "ollama_tag": "deepseek-r1:14b",
+      "check_path": "library/deepseek-r1"
+    },
+    {
+      "repos": ["unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF", "bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF"],
+      "ollama_tag": "deepseek-r1:7b",
+      "check_path": "library/deepseek-r1"
+    },
+    {
+      "repos": ["unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF", "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF"],
+      "ollama_tag": "deepseek-r1:1.5b",
+      "check_path": "library/deepseek-r1"
+    },
+    {
+      "repos": ["unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF", "Mungert/DeepSeek-R1-Distill-Llama-70B-GGUF"],
+      "ollama_tag": "deepseek-r1:70b",
+      "check_path": "library/deepseek-r1"
+    },
+    {
+      "repos": ["Qwen/Qwen2.5-Coder-7B-Instruct-GGUF", "unsloth/Qwen2.5-Coder-7B-Instruct-GGUF"],
+      "ollama_tag": "qwen2.5-coder:7b",
+      "check_path": "library/qwen2.5-coder"
+    },
+    {
+      "repos": ["Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF", "unsloth/Qwen2.5-Coder-1.5B-Instruct-GGUF"],
+      "ollama_tag": "qwen2.5-coder:1.5b",
+      "check_path": "library/qwen2.5-coder"
+    },
+    {
+      "repos": ["huihui-ai/Huihui-Qwen3.8-27B-abliterated", "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF"],
+      "ollama_tag": "huihui_ai/qwen3.8-abliterated",
+      "check_path": "huihui_ai/qwen3.8-abliterated"
+    }
+  ],
+  "reference_guides": [
+    {
+      "id": "hf_api",
+      "name": "Hugging Face Hub API",
+      "url": "https://huggingface.co/api/models?filter=gguf&sort=downloads&direction=-1&limit=1",
+      "display_url": "https://huggingface.co/models?library=gguf&sort=downloads",
+      "kind": "api",
+      "role": "Primary live model ranking, downloads, likes, trend score, and GGUF shard sizing"
+    },
+    {
+      "id": "ollama_library",
+      "name": "Ollama Library",
+      "url": "https://ollama.com/library/qwen3.8",
+      "display_url": "https://ollama.com/library",
+      "kind": "web",
+      "role": "Pull-tag verification for local CLI/API deployment"
+    },
+    {
+      "id": "aliteq_vram",
+      "name": "Aliteq VRAM Tiers Guide",
+      "url": "https://aliteq.com/best-local-llm-vram-tiers-what-actually-fits",
+      "display_url": "https://aliteq.com/best-local-llm-vram-tiers-what-actually-fits",
+      "kind": "guide",
+      "role": "Hardware VRAM fit cross-check"
+    },
+    {
+      "id": "commentllm",
+      "name": "commentllm.com",
+      "url": "https://commentllm.com/",
+      "display_url": "https://commentllm.com/",
+      "kind": "guide",
+      "role": "Community uncensored/abliterated discussion & rankings"
+    },
+    {
+      "id": "reviewai",
+      "name": "reviewai.net",
+      "url": "https://reviewai.net/",
+      "display_url": "https://reviewai.net/",
+      "kind": "guide",
+      "role": "Local LLM benchmark commentary"
+    },
+    {
+      "id": "abliterator",
+      "name": "abliterator.ai",
+      "url": "https://abliterator.ai/",
+      "display_url": "https://abliterator.ai/",
+      "kind": "guide",
+      "role": "Refusal-removal / abliterated model tracking"
+    }
+  ]
+}

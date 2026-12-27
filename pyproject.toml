@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "unit: fast offline unit and schema tests",
+    "smoke: HTTP smoke tests against built _site artifact",
+    "e2e: headless Chromium Playwright end-to-end tests",
+]

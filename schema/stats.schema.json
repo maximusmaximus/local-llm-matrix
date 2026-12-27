@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maximusmaximus.github.io/local-llm-matrix/schema/stats.schema.json",
+  "title": "Local LLM Matrix — stats.json (Health & Deploy Verification)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "last_updated",
+    "generated_at",
+    "content_hash",
+    "metrics",
+    "last_update"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "minLength": 1 },
+    "last_updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "generated_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "content_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "categories_count",
+        "models_total",
+        "unique_hf_repos",
+        "ollama_verified_count",
+        "fits_24gb_count",
+        "fits_32gb_count",
+        "sources_healthy",
+        "sources_total",
+        "sources_health_pct",
+        "avg_source_latency_ms"
+      ],
+      "properties": {
+        "categories_count": { "type": "integer", "minimum": 6 },
+        "models_total": { "type": "integer", "minimum": 1 },
+        "unique_hf_repos": { "type": "integer", "minimum": 1 },
+        "ollama_verified_count": { "type": "integer", "minimum": 0 },
+        "fits_24gb_count": { "type": "integer", "minimum": 0 },
+        "fits_32gb_count": { "type": "integer", "minimum": 0 },
+        "sources_healthy": { "type": "integer", "minimum": 0 },
+        "sources_total": { "type": "integer", "minimum": 1 },
+        "sources_health_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "avg_source_latency_ms": { "type": ["integer", "null"], "minimum": 0 }
+      }
+    },
+    "last_update": {
+      "type": "object",
+      "required": ["trigger", "meaningful_change", "changes"],
+      "properties": {
+        "trigger": { "type": "string" },
+        "meaningful_change": { "type": "boolean" },
+        "changes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

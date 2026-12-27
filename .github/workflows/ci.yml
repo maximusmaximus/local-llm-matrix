@@ -1,0 +1,91 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_call:
+    inputs:
+      ref:
+        description: "Git ref to check out and validate"
+        required: false
+        type: string
+        default: ""
+
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ inputs.ref || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  validate:
+    name: Validate, security scan & unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Syntax check Python scripts
+        run: python -m py_compile scripts/security_scan.py scripts/update_matrix.py scripts/build_site.py scripts/smoke_live_pages.py
+      - name: Run zero-leak security scan
+        run: python scripts/security_scan.py --root .
+      - name: Validate JSON schemas, content hashes, history & doc parity
+        run: python scripts/update_matrix.py --root . --check
+      - name: Run unit tests
+        run: pytest -v -m unit
+
+  e2e_and_smoke:
+    name: Build _site, smoke tests & Playwright E2E
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-e2e.txt
+      - name: Install E2E dependencies
+        run: python -m pip install -r requirements-e2e.txt
+      - name: Cache Playwright Chromium browser
+        id: pw_cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ hashFiles('requirements-e2e.txt') }}
+      - name: Install Chromium system libraries
+        run: python -m playwright install-deps chromium
+      - name: Install Playwright Chromium binary on cache miss
+        if: steps.pw_cache.outputs.cache-hit != 'true'
+        run: python -m playwright install chromium
+      - name: Build static Pages artifact
+        run: python scripts/build_site.py --root . --out _site
+      - name: Run HTTP smoke tests and Playwright E2E suite
+        run: pytest -v -m "smoke or e2e"
+      - name: Upload E2E debug artifacts on failure
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: e2e-debug-${{ github.run_id }}
+          path: |
+            test-results/
+            playwright-report/
+          if-no-files-found: ignore
+          retention-days: 7
