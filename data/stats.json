@@ -1,26 +1,30 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-27",
-  "generated_at": "2026-12-27T22:10:29Z",
-  "content_hash": "15439e1e91bab74c0beaa52ddc43672f80aa6cf7d397b32bc1669670751a9328",
+  "last_updated": "2026-12-28",
+  "generated_at": "2026-12-28T13:20:39Z",
+  "content_hash": "08e54bd7aaa467a765ee730b53df8c9c420eef6aee2cd5ee29a9d46545c543ce",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
     "unique_hf_repos": 59,
     "ollama_verified_count": 19,
     "fits_24gb_count": 55,
-    "fits_32gb_count": 58,
+    "fits_32gb_count": 57,
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 171
+    "avg_source_latency_ms": 199
   },
   "last_update": {
-    "trigger": "workflow_dispatch",
+    "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "Reasoning: added UD 2.0 Qwen3.6 35B A3B Claude 4.6 Opus Reasoning Distilled.",
-      "Reasoning: removed LFM2.5 1.2B Thinking."
+      "General / Chat: added Gemma 4 31B Persona Voice.",
+      "General / Chat: removed Ornith 1.5 35B A3B.",
+      "Reasoning: added LFM2.5 1.2B Thinking.",
+      "Reasoning: removed Mellum2.1 12B A2.5B Thinking.",
+      "Multimodal / Vision: added DeepSeek V4.1 Flash 1214 GSQ RCO.",
+      "Multimodal / Vision: removed Qwen3.6 35B A3B MTP."
     ]
   }
 }
