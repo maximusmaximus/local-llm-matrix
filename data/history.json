@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0.0",
-  "total_runs": 2,
+  "total_runs": 3,
   "runs": [
+    {
+      "timestamp": "2026-12-28T13:20:39Z",
+      "date": "2026-12-28",
+      "content_hash": "08e54bd7aaa467a765ee730b53df8c9c420eef6aee2cd5ee29a9d46545c543ce",
+      "trigger": "ci-schedule",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "General / Chat: added Gemma 4 31B Persona Voice.",
+        "General / Chat: removed Ornith 1.5 35B A3B.",
+        "Reasoning: added LFM2.5 1.2B Thinking.",
+        "Reasoning: removed Mellum2.1 12B A2.5B Thinking.",
+        "Multimodal / Vision: added DeepSeek V4.1 Flash 1214 GSQ RCO.",
+        "Multimodal / Vision: removed Qwen3.6 35B A3B MTP."
+      ]
+    },
     {
       "timestamp": "2026-12-27T22:10:29Z",
       "date": "2026-12-27",
