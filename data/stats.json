@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0.0",
   "last_updated": "2026-12-29",
-  "generated_at": "2026-12-29T12:45:34Z",
-  "content_hash": "7cbd747eb353e4d99458d18b7e8355d91554940a0624e7be599d17d9075dace9",
+  "generated_at": "2026-12-29T22:15:39Z",
+  "content_hash": "be96801ea624bceb624b635fb3241b3964a242466d3a85fde4c4320e40388a9a",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
     "unique_hf_repos": 59,
     "ollama_verified_count": 19,
-    "fits_24gb_count": 53,
-    "fits_32gb_count": 56,
+    "fits_24gb_count": 54,
+    "fits_32gb_count": 57,
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 171
+    "avg_source_latency_ms": 537
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "Reasoning: added LFM2.5 1.2B Thinking.",
-      "Reasoning: removed Qwen3.5 4B Claude 4.6 Opus Reasoning Distilled."
+      "Roleplay / Creative: added Qwen3 4B RPG Roleplay V2.",
+      "Roleplay / Creative: removed MileOne RP Qwen4 35B A3B."
     ]
   }
 }
