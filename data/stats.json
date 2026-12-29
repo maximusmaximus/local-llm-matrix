@@ -1,30 +1,28 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-28",
-  "generated_at": "2026-12-28T13:20:39Z",
-  "content_hash": "08e54bd7aaa467a765ee730b53df8c9c420eef6aee2cd5ee29a9d46545c543ce",
+  "last_updated": "2026-12-29",
+  "generated_at": "2026-12-29T00:39:32Z",
+  "content_hash": "48c78208b95cb53ce30dd308cbb1314680707087a06985a5dcffecb8bba2915d",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
     "unique_hf_repos": 59,
     "ollama_verified_count": 19,
-    "fits_24gb_count": 55,
-    "fits_32gb_count": 57,
+    "fits_24gb_count": 53,
+    "fits_32gb_count": 56,
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 199
+    "avg_source_latency_ms": 201
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "General / Chat: added Gemma 4 31B Persona Voice.",
-      "General / Chat: removed Ornith 1.5 35B A3B.",
-      "Reasoning: added LFM2.5 1.2B Thinking.",
-      "Reasoning: removed Mellum2.1 12B A2.5B Thinking.",
-      "Multimodal / Vision: added DeepSeek V4.1 Flash 1214 GSQ RCO.",
-      "Multimodal / Vision: removed Qwen3.6 35B A3B MTP."
+      "Reasoning: added Mellum2.1 12B A2.5B Thinking.",
+      "Reasoning: removed LFM2.5 1.2B Thinking.",
+      "Roleplay / Creative: added MileOne RP Qwen4 35B A3B, JoyFox Qwen3.6 35B A3B RP Aggressive.",
+      "Roleplay / Creative: removed Qwen3 4B RPG Roleplay V2, Llama 3 Taiwan RP NSFW 8B 128k v1."
     ]
   }
 }

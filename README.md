@@ -4,7 +4,7 @@
 [![Deploy GitHub Pages](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/pages.yml/badge.svg)](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/pages.yml)
 [![Scheduled Matrix Update](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/scheduled-update.yml/badge.svg)](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/scheduled-update.yml)
 
-**Last Updated:** 2026-12-28
+**Last Updated:** 2026-12-29
 
 Up-to-date guide and automated matrix for running the latest open-weight LLMs on high-end home gaming computers (primarily **NVIDIA RTX 4090 24GB** and **RTX 5090 32GB**, plus compact dual-use and MoE-offload tiers).
 
@@ -13,7 +13,7 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 ## Live Matrix Snapshot
 
 <!-- MATRIX:START -->
-> **Live Snapshot:** `2026-12-28` · `70` ranked entries across `7` categories · `55` fit RTX 4090 (24 GB) · `57` fit RTX 5090 (32 GB) · Sources healthy: `6/6` · Hash: `08e54bd7aaa4`
+> **Live Snapshot:** `2026-12-29` · `70` ranked entries across `7` categories · `53` fit RTX 4090 (24 GB) · `56` fit RTX 5090 (32 GB) · Sources healthy: `6/6` · Hash: `48c78208b95c`
 
 ### General / Chat
 
@@ -23,7 +23,7 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 | 2 | [Muse Glimmer 1.5 30B](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) | ~20.0 GB | `24GB` | 4.0M | `hf.co/unsloth/Muse-Glimmer-1.5-30B-GGUF:IQ4_XS` |
 | 3 | [Inkling 2 Mini](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | ~18.8 GB | `24GB` | 9.0M | `hf.co/unsloth/Inkling-2-Mini-GGUF:Q4_K_M` |
 | 4 | [Qwen3.8 27B](https://huggingface.co/Qwen/Qwen3.8-27B) | ~19.1 GB | `24GB` | 8.1M | `qwen3.8:27b` |
-| 5 | [gemma 4 26B A4B it](https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF) | ~19.6 GB | `24GB` | 4.5M | `gemma4:26b` |
+| 5 | [Qwen3.8 Flash Next](https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF) | ~101.8 GB | `48GB+ / Multi-GPU` | 9.7M | `qwen3.8-flash-next` |
 
 ### Coding / Agents
 
@@ -62,8 +62,8 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 | 1 | [Qwen4 35B A3B](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | ~37.7 GB | `48GB+ MoE Offload` | 47.6M | `qwen4:35b-a3b` |
 | 2 | [Muse Glimmer 1.5 30B](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) | ~20.0 GB | `24GB` | 4.0M | `hf.co/unsloth/Muse-Glimmer-1.5-30B-GGUF:IQ4_XS` |
 | 3 | [Inkling 2 Mini](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | ~18.8 GB | `24GB` | 9.0M | `hf.co/unsloth/Inkling-2-Mini-GGUF:Q4_K_M` |
-| 4 | [gemma 4 26B A4B it](https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF) | ~19.6 GB | `24GB` | 4.5M | `gemma4:26b` |
-| 5 | [Qwen3.8 Flash Next](https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF) | ~101.8 GB | `48GB+ / Multi-GPU` | 9.7M | `qwen3.8-flash-next` |
+| 4 | [Qwen3.8 Flash Next](https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF) | ~101.8 GB | `48GB+ / Multi-GPU` | 9.7M | `qwen3.8-flash-next` |
+| 5 | [gemma 4 26B A4B it](https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF) | ~19.6 GB | `24GB` | 4.5M | `gemma4:26b` |
 
 ### Efficient / Small
 
@@ -72,8 +72,8 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 | 1 | [Ornith 1.5 9B](https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF) | ~7.4 GB | `<=12GB` | 5.8M | `hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M` |
 | 2 | [Qwen3.5 9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF) | ~8.2 GB | `<=12GB` | 4.4M | `hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M` |
 | 3 | [Qwen3.5 4B](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF) | ~5.0 GB | `<=12GB` | 2.8M | `hf.co/unsloth/Qwen3.5-4B-GGUF:Q4_K_M` |
-| 4 | [Qwen3 4B](https://huggingface.co/Qwen/Qwen3-4B-GGUF) | ~4.1 GB | `<=12GB` | 1.7M | `qwen3:4b` |
-| 5 | [Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B-GGUF) | ~6.6 GB | `<=12GB` | 1.4M | `qwen3:8b` |
+| 4 | [Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B-GGUF) | ~6.6 GB | `<=12GB` | 1.4M | `qwen3:8b` |
+| 5 | [Qwen3 4B](https://huggingface.co/Qwen/Qwen3-4B-GGUF) | ~4.1 GB | `<=12GB` | 1.7M | `qwen3:4b` |
 
 ### Roleplay / Creative
 
