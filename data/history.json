@@ -1,7 +1,23 @@
 {
   "schema_version": "1.0.0",
-  "total_runs": 3,
+  "total_runs": 4,
   "runs": [
+    {
+      "timestamp": "2026-12-29T00:39:32Z",
+      "date": "2026-12-29",
+      "content_hash": "48c78208b95cb53ce30dd308cbb1314680707087a06985a5dcffecb8bba2915d",
+      "trigger": "ci-schedule",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "Reasoning: added Mellum2.1 12B A2.5B Thinking.",
+        "Reasoning: removed LFM2.5 1.2B Thinking.",
+        "Roleplay / Creative: added MileOne RP Qwen4 35B A3B, JoyFox Qwen3.6 35B A3B RP Aggressive.",
+        "Roleplay / Creative: removed Qwen3 4B RPG Roleplay V2, Llama 3 Taiwan RP NSFW 8B 128k v1."
+      ]
+    },
     {
       "timestamp": "2026-12-28T13:20:39Z",
       "date": "2026-12-28",
