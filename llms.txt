@@ -1,8 +1,8 @@
 # Local LLM Matrix for High-End Home Gaming PCs
 
 Last Updated: 2026-12-30
-Generated At: 2026-12-30T11:58:41Z
-Content Hash: fdf89f3280d7462450f22f9ec0d95272691c0e499a333726827f9f739f6a4632
+Generated At: 2026-12-30T22:12:57Z
+Content Hash: a3d162aa2ade4e3d8b99a5d4e8ad81f327ac249eb1991e2a0fd6832ca6b26272
 Categories: 7 | Ranked Models: 70 | Healthy Sources: 6/6
 
 ## Machine-Readable Endpoints
@@ -12,85 +12,85 @@ Categories: 7 | Ranked Models: 70 | Healthy Sources: 6/6
 - https://maximusmaximus.github.io/local-llm-matrix/data/history.json (rolling update log)
 
 ## General / Chat (general)
-1. Qwen4 35B A3B | vram_q4=37.7GB | tier=48GB+ MoE Offload | ollama=qwen4:35b-a3b | hf=unsloth/Qwen4-35B-A3B-GGUF | downloads=48935010
-2. Muse Glimmer 1.5 30B | vram_q4=20.0GB | tier=24GB | ollama=hf.co/unsloth/Muse-Glimmer-1.5-30B-GGUF:IQ4_XS | hf=unsloth/Muse-Glimmer-1.5-30B-GGUF | downloads=4301820
-3. Inkling 2 Mini | vram_q4=18.8GB | tier=24GB | ollama=hf.co/unsloth/Inkling-2-Mini-GGUF:Q4_K_M | hf=unsloth/Inkling-2-Mini-GGUF | downloads=9014330
-4. Gemma 4 31B Persona Voice | vram_q4=20.4GB | tier=24GB | ollama=hf.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF:Q4_K_M | hf=ego-ai/Gemma-4-31B-Persona-Voice-GGUF | downloads=22378075
-5. Qwen3.8 27B | vram_q4=19.1GB | tier=24GB | ollama=qwen3.8:27b | hf=Qwen/Qwen3.8-27B | downloads=8062985
-6. Qwen3.8 Flash Next | vram_q4=101.8GB | tier=48GB+ / Multi-GPU | ollama=qwen3.8-flash-next | hf=unsloth/Qwen3.8-Flash-Next-GGUF | downloads=9666518
+1. Qwen4 35B A3B | vram_q4=37.7GB | tier=48GB+ MoE Offload | ollama=qwen4:35b-a3b | hf=unsloth/Qwen4-35B-A3B-GGUF | downloads=50615288
+2. Muse Glimmer 1.5 30B | vram_q4=20.0GB | tier=24GB | ollama=hf.co/unsloth/Muse-Glimmer-1.5-30B-GGUF:IQ4_XS | hf=unsloth/Muse-Glimmer-1.5-30B-GGUF | downloads=4523281
+3. Inkling 2 Mini | vram_q4=18.8GB | tier=24GB | ollama=hf.co/unsloth/Inkling-2-Mini-GGUF:Q4_K_M | hf=unsloth/Inkling-2-Mini-GGUF | downloads=8976993
+4. Gemma 4 31B Persona Voice | vram_q4=20.4GB | tier=24GB | ollama=hf.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF:Q4_K_M | hf=ego-ai/Gemma-4-31B-Persona-Voice-GGUF | downloads=22552943
+5. Qwen3.8 27B | vram_q4=19.1GB | tier=24GB | ollama=qwen3.8:27b | hf=Qwen/Qwen3.8-27B | downloads=8017528
+6. Qwen3.8 Flash Next | vram_q4=101.8GB | tier=48GB+ / Multi-GPU | ollama=qwen3.8-flash-next | hf=unsloth/Qwen3.8-Flash-Next-GGUF | downloads=9702375
 7. gemma 4 26B A4B it | vram_q4=19.6GB | tier=24GB | ollama=gemma4:26b | hf=unsloth/gemma-4-26B-A4B-it-GGUF | downloads=4284354
-8. Ornith 1.5 9B | vram_q4=7.4GB | tier=<=12GB | ollama=hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M | hf=ornith-ai/Ornith-1.5-9B-GGUF | downloads=5741669
+8. Ornith 1.5 9B | vram_q4=7.4GB | tier=<=12GB | ollama=hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M | hf=ornith-ai/Ornith-1.5-9B-GGUF | downloads=5819623
 9. Qwen3.5 9B | vram_q4=8.2GB | tier=<=12GB | ollama=hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M | hf=unsloth/Qwen3.5-9B-GGUF | downloads=4724589
-10. NemoChonk Nano 95B A7B Preview | vram_q4=63.0GB | tier=48GB+ MoE Offload | ollama=hf.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF:Q4_K_M | hf=unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF | downloads=3745289
+10. NemoChonk Nano 95B A7B Preview | vram_q4=63.0GB | tier=48GB+ MoE Offload | ollama=hf.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF:Q4_K_M | hf=unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF | downloads=3891903
 
 ## Coding / Agents (coding)
-1. Qwen3.8 27B | vram_q4=19.1GB | tier=24GB | ollama=qwen3.8:27b | hf=Qwen/Qwen3.8-27B | downloads=8062985
-2. Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored | vram_q4=20.5GB | tier=24GB | ollama=hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF | downloads=3298403
+1. Qwen3.8 27B | vram_q4=19.1GB | tier=24GB | ollama=qwen3.8:27b | hf=Qwen/Qwen3.8-27B | downloads=8017528
+2. Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored | vram_q4=20.5GB | tier=24GB | ollama=hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF | downloads=3318647
 3. Qwen3 Coder 30B A3B Instruct | vram_q4=20.3GB | tier=24GB | ollama=qwen3-coder:30b | hf=unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF | downloads=1177201
-4. Qwen4 35B A3B Fable 5 Coding Distilled | vram_q4=23.7GB | tier=24GB | ollama=hf.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF:Q4_K_M | hf=banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | downloads=1049093
+4. Qwen4 35B A3B Fable 5 Coding Distilled | vram_q4=23.7GB | tier=24GB | ollama=hf.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF:Q4_K_M | hf=banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | downloads=1071690
 5. Qwen2.5 Coder 7B Instruct | vram_q4=6.3GB | tier=<=12GB | ollama=qwen2.5-coder:7b | hf=Qwen/Qwen2.5-Coder-7B-Instruct-GGUF | downloads=601187
-6. Qwen3.5 4B 3D Coder | vram_q4=4.3GB | tier=<=12GB | ollama=hf.co/ccore/Qwen3.5-4B-3D-Coder:Q4_K_M | hf=ccore/Qwen3.5-4B-3D-Coder | downloads=628142
+6. Qwen3.5 4B 3D Coder | vram_q4=4.3GB | tier=<=12GB | ollama=hf.co/ccore/Qwen3.5-4B-3D-Coder:Q4_K_M | hf=ccore/Qwen3.5-4B-3D-Coder | downloads=631715
 7. Qwen3 Coder Next | vram_q4=50.4GB | tier=48GB+ / Multi-GPU | ollama=hf.co/unsloth/Qwen3-Coder-Next-GGUF:Q4_K_M | hf=unsloth/Qwen3-Coder-Next-GGUF | downloads=616058
-8. Qwen3.8 Flash Next GSQ RCO Coder | vram_q4=77.6GB | tier=48GB+ / Multi-GPU | ollama=hf.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF:IQ1_M | hf=ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF | downloads=1134626
-9. Qwen3.8 27B Fable 5 Coding Distilled | vram_q4=18.5GB | tier=24GB | ollama=hf.co/mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF:Q4_K_M | hf=mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF | downloads=1935490
+8. Qwen3.8 Flash Next GSQ RCO Coder | vram_q4=77.6GB | tier=48GB+ / Multi-GPU | ollama=hf.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF:IQ1_M | hf=ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF | downloads=1128963
+9. Qwen3.8 27B Fable 5 Coding Distilled | vram_q4=18.5GB | tier=24GB | ollama=hf.co/mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF:Q4_K_M | hf=mradermacher/Qwen3.8-27B-Fable-5-Coding-Distilled-GGUF | downloads=1941589
 10. Qwen2.5 Coder 1.5B Instruct | vram_q4=2.7GB | tier=<=12GB | ollama=qwen2.5-coder:1.5b | hf=Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF | downloads=253346
 
 ## Uncensored / Abliterated (uncensored_abliterated)
-1. Qwen4 35B A3B Uncensored | vram_q4=39.9GB | tier=48GB+ MoE Offload | ollama=hf.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M | hf=AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | downloads=21114061
-2. Muse Glimmer 1.5 30B Uncensored | vram_q4=22.2GB | tier=24GB | ollama=hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M | hf=AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF | downloads=5233017
-3. Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored | vram_q4=20.5GB | tier=24GB | ollama=hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF | downloads=3298403
-4. Inkling 2 Mini Uncensored | vram_q4=18.4GB | tier=24GB | ollama=hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF:IQ4_XS | hf=AtomicChat/Inkling-2-Mini-Uncensored-GGUF | downloads=6736536
-5. Huihui Qwen3.8 27B Abliterated | vram_q4=19.1GB | tier=24GB+ | ollama=huihui_ai/qwen3.8-abliterated | hf=huihui-ai/Huihui-Qwen3.8-27B-abliterated | downloads=5769394
-6. Qwen3.6 35B A3B Uncensored HauhauCS Aggressive | vram_q4=23.7GB | tier=24GB | ollama=hf.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive:Q4_K_M | hf=HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive | downloads=1949281
+1. Qwen4 35B A3B Uncensored | vram_q4=39.9GB | tier=48GB+ MoE Offload | ollama=hf.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M | hf=AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | downloads=21597927
+2. Muse Glimmer 1.5 30B Uncensored | vram_q4=22.2GB | tier=24GB | ollama=hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M | hf=AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF | downloads=5452011
+3. Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored | vram_q4=20.5GB | tier=24GB | ollama=hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF | downloads=3318647
+4. Inkling 2 Mini Uncensored | vram_q4=18.4GB | tier=24GB | ollama=hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF:IQ4_XS | hf=AtomicChat/Inkling-2-Mini-Uncensored-GGUF | downloads=6852668
+5. Huihui Qwen3.8 27B Abliterated | vram_q4=19.1GB | tier=24GB+ | ollama=huihui_ai/qwen3.8-abliterated | hf=huihui-ai/Huihui-Qwen3.8-27B-abliterated | downloads=5751801
+6. Qwen3.6 35B A3B Uncensored HauhauCS Aggressive | vram_q4=23.7GB | tier=24GB | ollama=hf.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive:Q4_K_M | hf=HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive | downloads=1962353
 7. Qwen3.5 9B Uncensored HauhauCS Aggressive | vram_q4=7.2GB | tier=<=12GB | ollama=hf.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive:Q4_K_M | hf=HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive | downloads=1229347
-8. DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO | vram_q4=284.5GB | tier=48GB+ / Multi-GPU | ollama=hf.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF:Q2_K | hf=AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF | downloads=1203756
-9. Qwen3.5 9B The Defiant Fable Uncensored Heretic | vram_q4=9.2GB | tier=<=12GB | ollama=hf.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF | downloads=1977314
-10. DeepSeek V4 Pro Qwen3.5 4B UNCENSORED heretic | vram_q4=4.4GB | tier=<=12GB | ollama=hf.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF:Q4_K_M | hf=mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF | downloads=1365196
+8. DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO | vram_q4=284.5GB | tier=48GB+ / Multi-GPU | ollama=hf.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF:Q2_K | hf=AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF | downloads=1257602
+9. Qwen3.5 9B The Defiant Fable Uncensored Heretic | vram_q4=9.2GB | tier=<=12GB | ollama=hf.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF | downloads=1992997
+10. DeepSeek V4 Pro Qwen3.5 4B UNCENSORED heretic | vram_q4=4.4GB | tier=<=12GB | ollama=hf.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF:Q4_K_M | hf=mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF | downloads=1392202
 
 ## Reasoning (reasoning)
-1. Qwen3.8 27B Turbo Brilliance 50X Reasoning Instruct | vram_q4=19.1GB | tier=24GB | ollama=hf.co/DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF | downloads=1397310
+1. Qwen3.8 27B Turbo Brilliance 50X Reasoning Instruct | vram_q4=19.1GB | tier=24GB | ollama=hf.co/DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF:Q4_K_M | hf=DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF | downloads=1396891
 2. DeepSeek R1 Distill Qwen 1.5B | vram_q4=2.7GB | tier=<=12GB | ollama=deepseek-r1:1.5b | hf=unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF | downloads=243628
-3. ThinkingCap Qwen3.8 27B | vram_q4=19.9GB | tier=24GB | ollama=hf.co/bottlecapai/ThinkingCap-Qwen3.8-27B-GGUF:Q4_K_M | hf=bottlecapai/ThinkingCap-Qwen3.8-27B-GGUF | downloads=1242290
-4. Qwen3.6 40B Claude 4.6 Opus Deckard Heretic Uncensored Thinking | vram_q4=26.8GB | tier=32GB | ollama=hf.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF:Q4_K_M | hf=DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF | downloads=158227
+3. ThinkingCap Qwen3.8 27B | vram_q4=19.9GB | tier=24GB | ollama=hf.co/bottlecapai/ThinkingCap-Qwen3.8-27B-GGUF:Q4_K_M | hf=bottlecapai/ThinkingCap-Qwen3.8-27B-GGUF | downloads=1241234
+4. Qwen3.6 40B Claude 4.6 Opus Deckard Heretic Uncensored Thinking | vram_q4=26.8GB | tier=32GB | ollama=hf.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF:Q4_K_M | hf=DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF | downloads=158944
 5. DeepSeek R1 Distill Qwen 14B | vram_q4=10.6GB | tier=<=12GB | ollama=deepseek-r1:14b | hf=unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF | downloads=221609
 6. DeepSeek R1 Distill Qwen 7B | vram_q4=6.3GB | tier=<=12GB | ollama=deepseek-r1:7b | hf=bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF | downloads=152541
-7. UD 2.0 Qwen3.6 35B A3B Claude 4.6 Opus Reasoning Distilled | vram_q4=24.6GB | tier=32GB | ollama=hf.co/mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF:Q4_K_M | hf=mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF | downloads=690894
-8. Mellum2.1 12B A2.5B Thinking | vram_q4=9.7GB | tier=<=12GB | ollama=hf.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF:Q4_K_M | hf=JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF | downloads=76541
+7. UD 2.0 Qwen3.6 35B A3B Claude 4.6 Opus Reasoning Distilled | vram_q4=24.6GB | tier=32GB | ollama=hf.co/mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF:Q4_K_M | hf=mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF | downloads=708193
+8. Mellum2.1 12B A2.5B Thinking | vram_q4=9.7GB | tier=<=12GB | ollama=hf.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF:Q4_K_M | hf=JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF | downloads=74543
 9. LFM2.5 1.2B Thinking | vram_q4=2.3GB | tier=<=12GB | ollama=hf.co/LiquidAI/LFM2.5-1.2B-Thinking-GGUF:Q4_K_M | hf=LiquidAI/LFM2.5-1.2B-Thinking-GGUF | downloads=307180
 10. DeepSeek R1 Distill Llama 8B | vram_q4=6.5GB | tier=<=12GB | ollama=hf.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF:Q4_K_M | hf=unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF | downloads=105971
 
 ## Multimodal / Vision (multimodal)
-1. Qwen4 35B A3B | vram_q4=37.7GB | tier=48GB+ MoE Offload | ollama=qwen4:35b-a3b | hf=unsloth/Qwen4-35B-A3B-GGUF | downloads=48935010
-2. Muse Glimmer 1.5 30B | vram_q4=20.0GB | tier=24GB | ollama=hf.co/unsloth/Muse-Glimmer-1.5-30B-GGUF:IQ4_XS | hf=unsloth/Muse-Glimmer-1.5-30B-GGUF | downloads=4301820
-3. Inkling 2 Mini | vram_q4=18.8GB | tier=24GB | ollama=hf.co/unsloth/Inkling-2-Mini-GGUF:Q4_K_M | hf=unsloth/Inkling-2-Mini-GGUF | downloads=9014330
-4. Qwen3.8 Flash Next | vram_q4=101.8GB | tier=48GB+ / Multi-GPU | ollama=qwen3.8-flash-next | hf=unsloth/Qwen3.8-Flash-Next-GGUF | downloads=9666518
+1. Qwen4 35B A3B | vram_q4=37.7GB | tier=48GB+ MoE Offload | ollama=qwen4:35b-a3b | hf=unsloth/Qwen4-35B-A3B-GGUF | downloads=50615288
+2. Muse Glimmer 1.5 30B | vram_q4=20.0GB | tier=24GB | ollama=hf.co/unsloth/Muse-Glimmer-1.5-30B-GGUF:IQ4_XS | hf=unsloth/Muse-Glimmer-1.5-30B-GGUF | downloads=4523281
+3. Inkling 2 Mini | vram_q4=18.8GB | tier=24GB | ollama=hf.co/unsloth/Inkling-2-Mini-GGUF:Q4_K_M | hf=unsloth/Inkling-2-Mini-GGUF | downloads=8976993
+4. Qwen3.8 Flash Next | vram_q4=101.8GB | tier=48GB+ / Multi-GPU | ollama=qwen3.8-flash-next | hf=unsloth/Qwen3.8-Flash-Next-GGUF | downloads=9702375
 5. gemma 4 26B A4B it | vram_q4=19.6GB | tier=24GB | ollama=gemma4:26b | hf=unsloth/gemma-4-26B-A4B-it-GGUF | downloads=4284354
 6. Qwen3.5 9B | vram_q4=8.2GB | tier=<=12GB | ollama=hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M | hf=unsloth/Qwen3.5-9B-GGUF | downloads=4724589
-7. DeepSeek V4.1 Flash 1214 GSQ RCO | vram_q4=118.3GB | tier=48GB+ / Multi-GPU | ollama=hf.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF:IQ4_XS | hf=ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF | downloads=3034979
+7. DeepSeek V4.1 Flash 1214 GSQ RCO | vram_q4=118.3GB | tier=48GB+ / Multi-GPU | ollama=hf.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF:IQ4_XS | hf=ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF | downloads=3334842
 8. Qwen3.5 4B | vram_q4=5.0GB | tier=<=12GB | ollama=hf.co/unsloth/Qwen3.5-4B-GGUF:Q4_K_M | hf=unsloth/Qwen3.5-4B-GGUF | downloads=2951526
-9. Qwen4 35B A3B Cyber | vram_q4=35.6GB | tier=48GB+ MoE Offload | ollama=hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q4_K_M | hf=sergiogmn/Qwen4-35B-A3B-Cyber-GGUF | downloads=3455618
-10. Qwen3 VL 8B Instruct | vram_q4=7.3GB | tier=<=12GB | ollama=qwen3-vl:8b | hf=Qwen/Qwen3-VL-8B-Instruct-GGUF | downloads=3228575
+9. Qwen3 VL 8B Instruct | vram_q4=7.3GB | tier=<=12GB | ollama=qwen3-vl:8b | hf=Qwen/Qwen3-VL-8B-Instruct-GGUF | downloads=3228575
+10. Qwen4 35B A3B Cyber | vram_q4=35.6GB | tier=48GB+ MoE Offload | ollama=hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q4_K_M | hf=sergiogmn/Qwen4-35B-A3B-Cyber-GGUF | downloads=3587369
 
 ## Efficient / Small (efficient)
-1. Ornith 1.5 9B | vram_q4=7.4GB | tier=<=12GB | ollama=hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M | hf=ornith-ai/Ornith-1.5-9B-GGUF | downloads=5741669
+1. Ornith 1.5 9B | vram_q4=7.4GB | tier=<=12GB | ollama=hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M | hf=ornith-ai/Ornith-1.5-9B-GGUF | downloads=5819623
 2. Qwen3.5 9B | vram_q4=8.2GB | tier=<=12GB | ollama=hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M | hf=unsloth/Qwen3.5-9B-GGUF | downloads=4724589
 3. Qwen3.5 4B | vram_q4=5.0GB | tier=<=12GB | ollama=hf.co/unsloth/Qwen3.5-4B-GGUF:Q4_K_M | hf=unsloth/Qwen3.5-4B-GGUF | downloads=2951526
 4. Qwen3 8B | vram_q4=6.6GB | tier=<=12GB | ollama=qwen3:8b | hf=Qwen/Qwen3-8B-GGUF | downloads=1499850
 5. gemma 4 E4B it | vram_q4=7.5GB | tier=<=12GB | ollama=hf.co/unsloth/gemma-4-E4B-it-GGUF:Q4_K_M | hf=unsloth/gemma-4-E4B-it-GGUF | downloads=1418861
 6. Qwen3 4B | vram_q4=4.1GB | tier=<=12GB | ollama=qwen3:4b | hf=Qwen/Qwen3-4B-GGUF | downloads=1847846
 7. Qwen3 4B Instruct 2507 | vram_q4=4.1GB | tier=<=12GB | ollama=hf.co/unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M | hf=unsloth/Qwen3-4B-Instruct-2507-GGUF | downloads=2941309
-8. MiMo V2.6 Distill Qwen 9B | vram_q4=8.3GB | tier=<=12GB | ollama=hf.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF:Q4_K_M | hf=bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF | downloads=2434360
-9. Nemotron 3.5 Bolt E4B Artemis | vram_q4=6.5GB | tier=<=12GB | ollama=hf.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF:IQ2_XXS | hf=turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF | downloads=5991357
-10. Qwen2.5 1.5B Instruct | vram_q4=2.7GB | tier=<=12GB | ollama=hf.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M | hf=Qwen/Qwen2.5-1.5B-Instruct-GGUF | downloads=1572649
+8. MiMo V2.6 Distill Qwen 9B | vram_q4=8.3GB | tier=<=12GB | ollama=hf.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF:Q4_K_M | hf=bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF | downloads=2448291
+9. Nemotron 3.5 Bolt E4B Artemis | vram_q4=6.5GB | tier=<=12GB | ollama=hf.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF:IQ2_XXS | hf=turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF | downloads=6196272
+10. MiniCPM5 15B A2.5B | vram_q4=10.8GB | tier=<=12GB | ollama=hf.co/openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M | hf=openbmb/MiniCPM5-15B-A2.5B-GGUF | downloads=530774
 
 ## Roleplay / Creative (roleplay)
-1. Qwen4 35B A3B RP Uncensored | vram_q4=38.6GB | tier=48GB+ MoE Offload | ollama=hf.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF:Q4_K_M | hf=master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF | downloads=694940
-2. Qwen4 35B A3B Pruned Abliterated ZH Writing RP | vram_q4=17.3GB | tier=24GB | ollama=hf.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF:Q4_K_M | hf=FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF | downloads=139583
-3. Qwen3.8 Flash Next REAP Pruned Abliterated ZH Writing RP V2 | vram_q4=73.3GB | tier=48GB+ / Multi-GPU | ollama=hf.co/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF:IQ4_XS | hf=FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF | downloads=416853
-4. Qwen3.5 text 9B NSFW RP RolePlay | vram_q4=7.2GB | tier=<=12GB | ollama=hf.co/mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-GGUF:Q4_K_M | hf=mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-GGUF | downloads=88532
-5. gemma 4 Ortenzya The Creative Wordsmith 31B it uncensored heretic | vram_q4=21.5GB | tier=24GB | ollama=hf.co/llmfan46/gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic-GGUF:Q4_K_M | hf=llmfan46/gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic-GGUF | downloads=58862
-6. Qwen3.5 9B RP Uncensored | vram_q4=8.3GB | tier=<=12GB | ollama=hf.co/master-is-six/Qwen3.5-9B-RP-Uncensored-GGUF:Q4_K_M | hf=master-is-six/Qwen3.5-9B-RP-Uncensored-GGUF | downloads=80918
-7. edama petit 0.1 31b a3b roleplay ja | vram_q4=19.6GB | tier=24GB | ollama=hf.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf:Q4_0 | hf=StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf | downloads=41205
-8. Qwen3 8B Roleplay CN v7 | vram_q4=6.6GB | tier=<=12GB | ollama=hf.co/don0ox1/Qwen3-8B-Roleplay-CN-v7:Q4_K_M | hf=don0ox1/Qwen3-8B-Roleplay-CN-v7 | downloads=45509
-9. Llama 3 Taiwan RP NSFW 8B 128k v1 | vram_q4=6.5GB | tier=<=12GB | ollama=hf.co/Ceistheslug/Llama-3-Taiwan-RP-NSFW-8B-128k-v1-GGUF:Q4_K_M | hf=Ceistheslug/Llama-3-Taiwan-RP-NSFW-8B-128k-v1-GGUF | downloads=31246
+1. Qwen4 35B A3B RP Uncensored | vram_q4=38.6GB | tier=48GB+ MoE Offload | ollama=hf.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF:Q4_K_M | hf=master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF | downloads=713814
+2. Qwen3.8 Flash Next REAP Pruned Abliterated ZH Writing RP V2 | vram_q4=73.3GB | tier=48GB+ / Multi-GPU | ollama=hf.co/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF:IQ4_XS | hf=FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF | downloads=417627
+3. Qwen4 35B A3B Pruned Abliterated ZH Writing RP | vram_q4=17.3GB | tier=24GB | ollama=hf.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF:Q4_K_M | hf=FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF | downloads=144773
+4. Qwen3.5 text 9B NSFW RP RolePlay | vram_q4=7.2GB | tier=<=12GB | ollama=hf.co/mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-GGUF:Q4_K_M | hf=mradermacher/Qwen3.5-text-9B-NSFW-RP-RolePlay-GGUF | downloads=90489
+5. Qwen3.5 9B RP Uncensored | vram_q4=8.3GB | tier=<=12GB | ollama=hf.co/master-is-six/Qwen3.5-9B-RP-Uncensored-GGUF:Q4_K_M | hf=master-is-six/Qwen3.5-9B-RP-Uncensored-GGUF | downloads=86753
+6. gemma 4 Ortenzya The Creative Wordsmith 31B it uncensored heretic | vram_q4=21.5GB | tier=24GB | ollama=hf.co/llmfan46/gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic-GGUF:Q4_K_M | hf=llmfan46/gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic-GGUF | downloads=58895
+7. edama petit 0.1 31b a3b roleplay ja | vram_q4=19.6GB | tier=24GB | ollama=hf.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf:Q4_0 | hf=StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf | downloads=42349
+8. Llama 3 Taiwan RP NSFW 8B 128k v1 | vram_q4=6.5GB | tier=<=12GB | ollama=hf.co/Ceistheslug/Llama-3-Taiwan-RP-NSFW-8B-128k-v1-GGUF:Q4_K_M | hf=Ceistheslug/Llama-3-Taiwan-RP-NSFW-8B-128k-v1-GGUF | downloads=31707
+9. Qwen3 8B Roleplay CN v7 | vram_q4=6.6GB | tier=<=12GB | ollama=hf.co/don0ox1/Qwen3-8B-Roleplay-CN-v7:Q4_K_M | hf=don0ox1/Qwen3-8B-Roleplay-CN-v7 | downloads=46180
 10. Qwen3 4B RPG Roleplay V2 | vram_q4=4.1GB | tier=<=12GB | ollama=hf.co/Chun121/Qwen3-4B-RPG-Roleplay-V2:Q4_K_M | hf=Chun121/Qwen3-4B-RPG-Roleplay-V2 | downloads=20001

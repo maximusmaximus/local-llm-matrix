@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "last_updated": "2026-12-30",
-  "generated_at": "2026-12-30T11:58:41Z",
-  "content_hash": "fdf89f3280d7462450f22f9ec0d95272691c0e499a333726827f9f739f6a4632",
+  "generated_at": "2026-12-30T22:12:57Z",
+  "content_hash": "a3d162aa2ade4e3d8b99a5d4e8ad81f327ac249eb1991e2a0fd6832ca6b26272",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
@@ -13,16 +13,14 @@
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 197
+    "avg_source_latency_ms": 147
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "Reasoning: added DeepSeek R1 Distill Llama 8B.",
-      "Reasoning: removed DeepSeek R1 Distill Qwen 32B.",
-      "Roleplay / Creative: added Llama 3 Taiwan RP NSFW 8B 128k v1.",
-      "Roleplay / Creative: removed JoyFox Qwen3.6 35B A3B RP Aggressive."
+      "Efficient / Small: added MiniCPM5 15B A2.5B.",
+      "Efficient / Small: removed Qwen2.5 1.5B Instruct."
     ]
   }
 }

@@ -1,7 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "total_runs": 7,
+  "total_runs": 8,
   "runs": [
+    {
+      "timestamp": "2026-12-30T22:12:57Z",
+      "date": "2026-12-30",
+      "content_hash": "a3d162aa2ade4e3d8b99a5d4e8ad81f327ac249eb1991e2a0fd6832ca6b26272",
+      "trigger": "ci-schedule",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "Efficient / Small: added MiniCPM5 15B A2.5B.",
+        "Efficient / Small: removed Qwen2.5 1.5B Instruct."
+      ]
+    },
     {
       "timestamp": "2026-12-30T11:58:41Z",
       "date": "2026-12-30",
