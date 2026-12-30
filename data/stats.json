@@ -1,26 +1,28 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-29",
-  "generated_at": "2026-12-29T22:15:39Z",
-  "content_hash": "be96801ea624bceb624b635fb3241b3964a242466d3a85fde4c4320e40388a9a",
+  "last_updated": "2026-12-30",
+  "generated_at": "2026-12-30T11:58:41Z",
+  "content_hash": "fdf89f3280d7462450f22f9ec0d95272691c0e499a333726827f9f739f6a4632",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
     "unique_hf_repos": 59,
-    "ollama_verified_count": 19,
-    "fits_24gb_count": 54,
+    "ollama_verified_count": 18,
+    "fits_24gb_count": 55,
     "fits_32gb_count": 57,
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 537
+    "avg_source_latency_ms": 197
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "Roleplay / Creative: added Qwen3 4B RPG Roleplay V2.",
-      "Roleplay / Creative: removed MileOne RP Qwen4 35B A3B."
+      "Reasoning: added DeepSeek R1 Distill Llama 8B.",
+      "Reasoning: removed DeepSeek R1 Distill Qwen 32B.",
+      "Roleplay / Creative: added Llama 3 Taiwan RP NSFW 8B 128k v1.",
+      "Roleplay / Creative: removed JoyFox Qwen3.6 35B A3B RP Aggressive."
     ]
   }
 }

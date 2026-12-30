@@ -1,7 +1,23 @@
 {
   "schema_version": "1.0.0",
-  "total_runs": 6,
+  "total_runs": 7,
   "runs": [
+    {
+      "timestamp": "2026-12-30T11:58:41Z",
+      "date": "2026-12-30",
+      "content_hash": "fdf89f3280d7462450f22f9ec0d95272691c0e499a333726827f9f739f6a4632",
+      "trigger": "ci-schedule",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "Reasoning: added DeepSeek R1 Distill Llama 8B.",
+        "Reasoning: removed DeepSeek R1 Distill Qwen 32B.",
+        "Roleplay / Creative: added Llama 3 Taiwan RP NSFW 8B 128k v1.",
+        "Roleplay / Creative: removed JoyFox Qwen3.6 35B A3B RP Aggressive."
+      ]
+    },
     {
       "timestamp": "2026-12-29T22:15:39Z",
       "date": "2026-12-29",

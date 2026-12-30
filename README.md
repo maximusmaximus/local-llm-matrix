@@ -4,7 +4,7 @@
 [![Deploy GitHub Pages](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/pages.yml/badge.svg)](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/pages.yml)
 [![Scheduled Matrix Update](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/scheduled-update.yml/badge.svg)](https://github.com/maximusmaximus/local-llm-matrix/actions/workflows/scheduled-update.yml)
 
-**Last Updated:** 2026-12-29
+**Last Updated:** 2026-12-30
 
 Up-to-date guide and automated matrix for running the latest open-weight LLMs on high-end home gaming computers (primarily **NVIDIA RTX 4090 24GB** and **RTX 5090 32GB**, plus compact dual-use and MoE-offload tiers).
 
@@ -13,7 +13,7 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 ## Live Matrix Snapshot
 
 <!-- MATRIX:START -->
-> **Live Snapshot:** `2026-12-29` · `70` ranked entries across `7` categories · `54` fit RTX 4090 (24 GB) · `57` fit RTX 5090 (32 GB) · Sources healthy: `6/6` · Hash: `be96801ea624`
+> **Live Snapshot:** `2026-12-30` · `70` ranked entries across `7` categories · `55` fit RTX 4090 (24 GB) · `57` fit RTX 5090 (32 GB) · Sources healthy: `6/6` · Hash: `fdf89f3280d7`
 
 ### General / Chat
 
@@ -31,9 +31,9 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 | :-: | --- | :-: | :-: | :-: | --- |
 | 1 | [Qwen3.8 27B](https://huggingface.co/Qwen/Qwen3.8-27B) | ~19.1 GB | `24GB` | 8.1M | `qwen3.8:27b` |
 | 2 | [Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored](https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF) | ~20.5 GB | `24GB` | 3.3M | `hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF:Q4_K_M` |
-| 3 | [Qwen3 Coder 30B A3B Instruct](https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF) | ~20.3 GB | `24GB` | 1.6M | `qwen3-coder:30b` |
+| 3 | [Qwen3 Coder 30B A3B Instruct](https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF) | ~20.3 GB | `24GB` | 1.2M | `qwen3-coder:30b` |
 | 4 | [Qwen4 35B A3B Fable 5 Coding Distilled](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF) | ~23.7 GB | `24GB` | 1.0M | `hf.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF:Q4_K_M` |
-| 5 | [Qwen2.5 Coder 7B Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF) | ~6.3 GB | `<=12GB` | 595K | `qwen2.5-coder:7b` |
+| 5 | [Qwen2.5 Coder 7B Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF) | ~6.3 GB | `<=12GB` | 601K | `qwen2.5-coder:7b` |
 
 ### Uncensored / Abliterated
 
@@ -43,17 +43,17 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 | 2 | [Muse Glimmer 1.5 30B Uncensored](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | ~22.2 GB | `24GB` | 5.2M | `hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M` |
 | 3 | [Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored](https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF) | ~20.5 GB | `24GB` | 3.3M | `hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF:Q4_K_M` |
 | 4 | [Inkling 2 Mini Uncensored](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) | ~18.4 GB | `24GB` | 6.7M | `hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF:IQ4_XS` |
-| 5 | [Qwen3.6 35B A3B Uncensored HauhauCS Aggressive](https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive) | ~23.7 GB | `24GB` | 1.9M | `hf.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive:Q4_K_M` |
+| 5 | [Huihui Qwen3.8 27B Abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | ~19.1 GB | `24GB+` | 5.8M | `huihui_ai/qwen3.8-abliterated` |
 
 ### Reasoning
 
 | # | Model | Est. VRAM (Q4) | Tier | Downloads | Pull / Repo |
 | :-: | --- | :-: | :-: | :-: | --- |
 | 1 | [Qwen3.8 27B Turbo Brilliance 50X Reasoning Instruct](https://huggingface.co/DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF) | ~19.1 GB | `24GB` | 1.4M | `hf.co/DavidAU/Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF:Q4_K_M` |
-| 2 | [DeepSeek R1 Distill Qwen 1.5B](https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF) | ~2.7 GB | `<=12GB` | 251K | `deepseek-r1:1.5b` |
+| 2 | [DeepSeek R1 Distill Qwen 1.5B](https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF) | ~2.7 GB | `<=12GB` | 244K | `deepseek-r1:1.5b` |
 | 3 | [ThinkingCap Qwen3.8 27B](https://huggingface.co/bottlecapai/ThinkingCap-Qwen3.8-27B-GGUF) | ~19.9 GB | `24GB` | 1.2M | `hf.co/bottlecapai/ThinkingCap-Qwen3.8-27B-GGUF:Q4_K_M` |
-| 4 | [DeepSeek R1 Distill Qwen 14B](https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF) | ~10.6 GB | `<=12GB` | 222K | `deepseek-r1:14b` |
-| 5 | [Qwen3.6 40B Claude 4.6 Opus Deckard Heretic Uncensored Thinking](https://huggingface.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF) | ~26.8 GB | `32GB` | 158K | `hf.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF:Q4_K_M` |
+| 4 | [Qwen3.6 40B Claude 4.6 Opus Deckard Heretic Uncensored Thinking](https://huggingface.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF) | ~26.8 GB | `32GB` | 158K | `hf.co/DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF:Q4_K_M` |
+| 5 | [DeepSeek R1 Distill Qwen 14B](https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF) | ~10.6 GB | `<=12GB` | 222K | `deepseek-r1:14b` |
 
 ### Multimodal / Vision
 
@@ -70,9 +70,9 @@ See the **[interactive GitHub Pages site](https://maximusmaximus.github.io/local
 | # | Model | Est. VRAM (Q4) | Tier | Downloads | Pull / Repo |
 | :-: | --- | :-: | :-: | :-: | --- |
 | 1 | [Ornith 1.5 9B](https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF) | ~7.4 GB | `<=12GB` | 5.7M | `hf.co/ornith-ai/Ornith-1.5-9B-GGUF:Q4_K_M` |
-| 2 | [Qwen3.5 9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF) | ~8.2 GB | `<=12GB` | 4.6M | `hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M` |
-| 3 | [Qwen3.5 4B](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF) | ~5.0 GB | `<=12GB` | 2.9M | `hf.co/unsloth/Qwen3.5-4B-GGUF:Q4_K_M` |
-| 4 | [Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B-GGUF) | ~6.6 GB | `<=12GB` | 1.4M | `qwen3:8b` |
+| 2 | [Qwen3.5 9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF) | ~8.2 GB | `<=12GB` | 4.7M | `hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M` |
+| 3 | [Qwen3.5 4B](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF) | ~5.0 GB | `<=12GB` | 3.0M | `hf.co/unsloth/Qwen3.5-4B-GGUF:Q4_K_M` |
+| 4 | [Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B-GGUF) | ~6.6 GB | `<=12GB` | 1.5M | `qwen3:8b` |
 | 5 | [gemma 4 E4B it](https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF) | ~7.5 GB | `<=12GB` | 1.4M | `hf.co/unsloth/gemma-4-E4B-it-GGUF:Q4_K_M` |
 
 ### Roleplay / Creative
