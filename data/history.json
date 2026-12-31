@@ -1,7 +1,25 @@
 {
   "schema_version": "1.0.0",
-  "total_runs": 8,
+  "total_runs": 9,
   "runs": [
+    {
+      "timestamp": "2026-12-31T12:28:21Z",
+      "date": "2026-12-31",
+      "content_hash": "35c257c32128371cf3fed95ab035b34c580384f31a49356e18e75aa8358749d2",
+      "trigger": "ci-schedule",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "General / Chat: added Ornith 1.5 35B A3B.",
+        "General / Chat: removed NemoChonk Nano 95B A7B Preview.",
+        "Reasoning: added DeepSeek R1 Distill Qwen 7B, DeepSeek R1 Distill Qwen 32B.",
+        "Reasoning: removed DeepSeek R1 Distill Qwen 7B, Mellum2.1 12B A2.5B Thinking.",
+        "Roleplay / Creative: added MileOne RP Qwen4 35B A3B.",
+        "Roleplay / Creative: removed Qwen3 4B RPG Roleplay V2."
+      ]
+    },
     {
       "timestamp": "2026-12-30T22:12:57Z",
       "date": "2026-12-30",
