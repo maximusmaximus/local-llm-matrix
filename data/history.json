@@ -1,7 +1,23 @@
 {
   "schema_version": "1.0.0",
-  "total_runs": 9,
+  "total_runs": 10,
   "runs": [
+    {
+      "timestamp": "2026-12-31T21:56:10Z",
+      "date": "2026-12-31",
+      "content_hash": "9e2082a6bbbad7c034956ae423f8d381d7396c9a419177ca37cbc761eab0261c",
+      "trigger": "ci-schedule",
+      "meaningful_change": true,
+      "models_total": 70,
+      "sources_healthy": 6,
+      "sources_total": 6,
+      "changes": [
+        "General / Chat: added NemoChonk Nano 95B A7B Preview.",
+        "General / Chat: removed Ornith 1.5 35B A3B.",
+        "Reasoning: added Inkling 2 Mini Thinkingless.",
+        "Reasoning: removed DeepSeek R1 Distill Llama 8B."
+      ]
+    },
     {
       "timestamp": "2026-12-31T12:28:21Z",
       "date": "2026-12-31",

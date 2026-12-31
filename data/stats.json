@@ -1,30 +1,28 @@
 {
   "schema_version": "1.0.0",
   "last_updated": "2026-12-31",
-  "generated_at": "2026-12-31T12:28:21Z",
-  "content_hash": "35c257c32128371cf3fed95ab035b34c580384f31a49356e18e75aa8358749d2",
+  "generated_at": "2026-12-31T21:56:10Z",
+  "content_hash": "9e2082a6bbbad7c034956ae423f8d381d7396c9a419177ca37cbc761eab0261c",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
     "unique_hf_repos": 59,
     "ollama_verified_count": 19,
-    "fits_24gb_count": 55,
-    "fits_32gb_count": 57,
+    "fits_24gb_count": 54,
+    "fits_32gb_count": 56,
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 191
+    "avg_source_latency_ms": 244
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "General / Chat: added Ornith 1.5 35B A3B.",
-      "General / Chat: removed NemoChonk Nano 95B A7B Preview.",
-      "Reasoning: added DeepSeek R1 Distill Qwen 7B, DeepSeek R1 Distill Qwen 32B.",
-      "Reasoning: removed DeepSeek R1 Distill Qwen 7B, Mellum2.1 12B A2.5B Thinking.",
-      "Roleplay / Creative: added MileOne RP Qwen4 35B A3B.",
-      "Roleplay / Creative: removed Qwen3 4B RPG Roleplay V2."
+      "General / Chat: added NemoChonk Nano 95B A7B Preview.",
+      "General / Chat: removed Ornith 1.5 35B A3B.",
+      "Reasoning: added Inkling 2 Mini Thinkingless.",
+      "Reasoning: removed DeepSeek R1 Distill Llama 8B."
     ]
   }
 }
