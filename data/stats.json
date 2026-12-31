@@ -1,26 +1,30 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-30",
-  "generated_at": "2026-12-30T22:12:57Z",
-  "content_hash": "a3d162aa2ade4e3d8b99a5d4e8ad81f327ac249eb1991e2a0fd6832ca6b26272",
+  "last_updated": "2026-12-31",
+  "generated_at": "2026-12-31T12:28:21Z",
+  "content_hash": "35c257c32128371cf3fed95ab035b34c580384f31a49356e18e75aa8358749d2",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
     "unique_hf_repos": 59,
-    "ollama_verified_count": 18,
+    "ollama_verified_count": 19,
     "fits_24gb_count": 55,
     "fits_32gb_count": 57,
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 147
+    "avg_source_latency_ms": 191
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "Efficient / Small: added MiniCPM5 15B A2.5B.",
-      "Efficient / Small: removed Qwen2.5 1.5B Instruct."
+      "General / Chat: added Ornith 1.5 35B A3B.",
+      "General / Chat: removed NemoChonk Nano 95B A7B Preview.",
+      "Reasoning: added DeepSeek R1 Distill Qwen 7B, DeepSeek R1 Distill Qwen 32B.",
+      "Reasoning: removed DeepSeek R1 Distill Qwen 7B, Mellum2.1 12B A2.5B Thinking.",
+      "Roleplay / Creative: added MileOne RP Qwen4 35B A3B.",
+      "Roleplay / Creative: removed Qwen3 4B RPG Roleplay V2."
     ]
   }
 }
