@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "last_updated": "2027-01-01",
-  "generated_at": "2027-01-01T12:55:49Z",
-  "content_hash": "33c6f067f6d417674ecab9e24ea8dff4b7692512d79c6453005e294981f770f7",
+  "generated_at": "2027-01-01T22:20:20Z",
+  "content_hash": "fd03425c96f5eebdbcf1e543ad3fbba3e7904c2db6d4950e44b72cfe053d2840",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
@@ -13,14 +13,13 @@
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 164
+    "avg_source_latency_ms": 153
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "Multimodal / Vision: added gemma 4 12b it.",
-      "Multimodal / Vision: removed Qwen4 35B A3B Cyber."
+      "No ranking or VRAM tier changes detected since previous snapshot."
     ]
   }
 }
