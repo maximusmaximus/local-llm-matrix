@@ -1,28 +1,26 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-31",
-  "generated_at": "2026-12-31T21:56:10Z",
-  "content_hash": "9e2082a6bbbad7c034956ae423f8d381d7396c9a419177ca37cbc761eab0261c",
+  "last_updated": "2027-01-01",
+  "generated_at": "2027-01-01T12:55:49Z",
+  "content_hash": "33c6f067f6d417674ecab9e24ea8dff4b7692512d79c6453005e294981f770f7",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
     "unique_hf_repos": 59,
     "ollama_verified_count": 19,
-    "fits_24gb_count": 54,
-    "fits_32gb_count": 56,
+    "fits_24gb_count": 55,
+    "fits_32gb_count": 57,
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 244
+    "avg_source_latency_ms": 164
   },
   "last_update": {
     "trigger": "ci-schedule",
     "meaningful_change": true,
     "changes": [
-      "General / Chat: added NemoChonk Nano 95B A7B Preview.",
-      "General / Chat: removed Ornith 1.5 35B A3B.",
-      "Reasoning: added Inkling 2 Mini Thinkingless.",
-      "Reasoning: removed DeepSeek R1 Distill Llama 8B."
+      "Multimodal / Vision: added gemma 4 12b it.",
+      "Multimodal / Vision: removed Qwen4 35B A3B Cyber."
     ]
   }
 }
