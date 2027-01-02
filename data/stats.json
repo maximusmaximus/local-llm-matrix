@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2027-01-01",
-  "generated_at": "2027-01-01T22:20:20Z",
-  "content_hash": "fd03425c96f5eebdbcf1e543ad3fbba3e7904c2db6d4950e44b72cfe053d2840",
+  "last_updated": "2027-01-02",
+  "generated_at": "2027-01-02T11:36:03Z",
+  "content_hash": "cbc2706c79d8e5b447dd4a236ce65eb3e1e3f215191b16ebc716481a778a99db",
   "metrics": {
     "categories_count": 7,
     "models_total": 70,
@@ -13,7 +13,7 @@
     "sources_healthy": 6,
     "sources_total": 6,
     "sources_health_pct": 100.0,
-    "avg_source_latency_ms": 153
+    "avg_source_latency_ms": 194
   },
   "last_update": {
     "trigger": "ci-schedule",
